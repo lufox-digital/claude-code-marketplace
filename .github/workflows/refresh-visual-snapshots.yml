@@ -11,13 +11,14 @@ name: Refresh visual snapshots
 on:
   workflow_dispatch:
 
-permissions:
-  contents: write
-  pull-requests: write
+permissions: {}
 
 jobs:
   refresh:
     runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      pull-requests: write
     # A full pass (install, browsers, fetch, build, snapshots) takes ~4 minutes.
     # Without a bound, a hung step holds the runner until the 6-hour ceiling.
     timeout-minutes: 20
