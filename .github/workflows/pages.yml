@@ -12,6 +12,8 @@ on:
     # Weekly rebuild so skill-repo README updates land on the site without a marketplace change.
     - cron: "0 3 * * 0"
 
+permissions: {}
+
 concurrency:
   group: pages-${{ github.ref }}
   cancel-in-progress: ${{ github.event_name == 'pull_request' }}
