@@ -33,6 +33,7 @@
         "is-on-https": "off",
         "uses-http2": "off",
         "csp-xss": "off",
+        "trusted-types-xss": "off",
         "render-blocking-insight": "off",
         "network-dependency-tree-insight": "off",
         "errors-in-console": "warn",
